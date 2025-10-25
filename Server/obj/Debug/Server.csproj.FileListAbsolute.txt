@@ -1,0 +1,7 @@
+C:\Users\TOPLAPTOP\source\repos\WindowsFormsApp1\Server\bin\Debug\Server.exe.config
+C:\Users\TOPLAPTOP\source\repos\WindowsFormsApp1\Server\bin\Debug\Server.exe
+C:\Users\TOPLAPTOP\source\repos\WindowsFormsApp1\Server\bin\Debug\Server.pdb
+C:\Users\TOPLAPTOP\source\repos\WindowsFormsApp1\Server\obj\Debug\Server.csproj.AssemblyReference.cache
+C:\Users\TOPLAPTOP\source\repos\WindowsFormsApp1\Server\obj\Debug\Server.csproj.CoreCompileInputs.cache
+C:\Users\TOPLAPTOP\source\repos\WindowsFormsApp1\Server\obj\Debug\Server.exe
+C:\Users\TOPLAPTOP\source\repos\WindowsFormsApp1\Server\obj\Debug\Server.pdb

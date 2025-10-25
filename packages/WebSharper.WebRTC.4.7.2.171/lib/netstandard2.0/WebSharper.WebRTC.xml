@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <assembly>
+    <name>WebSharper.WebRTC</name>
+  </assembly>
+  <member name="M:WebSharper.JavaScript.MediaStream.#ctor(WebSharper.JavaScript.MediaStream[])">
+    <summary>Composes a new stream out of existing tracks.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStream.#ctor(WebSharper.JavaScript.MediaStream)">
+    <summary>Composes a new stream out of existing tracks.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStream.Clone">
+    <summary>Clones the given MediaStream and all its tracks.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStream.RemoveTrack(WebSharper.JavaScript.MediaStreamTrack)">
+    <summary>Removes the given MediaStreamTrack from this MediaStream.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStream.AddTrack(WebSharper.JavaScript.MediaStreamTrack)">
+    <summary>Adds the given MediaStreamTrack to this MediaStream.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStream.GetTrackById(System.String)">
+    <summary>Returns the first MediaStreamTrack whose id is equal to trackId from this MediaStream's tracklist.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStream.GetTracks">
+    <summary>Returns a sequence of MediaStreamTrack objects representing all the tracks in this stream.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStream.GetVideoTracks">
+    <summary>Returns a sequence of MediaStreamTrack objects representing the video tracks in this stream.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStream.GetAudioTracks">
+    <summary>Returns a sequence of MediaStreamTrack objects representing the audio tracks in this stream.</summary>
+  </member>
+  <member name="P:WebSharper.JavaScript.MediaStream.Id">
+    <summary>Globally unqiue identifier.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStreamTrack.ApplyConstraints(WebSharper.JavaScript.MediaTrackConstraints,System.Action,System.Action{WebSharper.JavaScript.MediaStreamError})">
+    <summary>Applies a set of constraints to the track.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStreamTrack.GetCapabilities">
+    <summary>See ConstrainablePattern Interface for the definition of this method.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStreamTrack.Stop">
+    <summary>Detaches the tracks's source.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStreamTrack.Clone">
+    <summary>Clones the given MediaStreamTrack.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaStreamTrack.GetNativeSettings">
+    <summary>Returns the native settings of all the properties of the object.</summary>
+  </member>
+  <member name="P:WebSharper.JavaScript.MediaStreamTrack.Remote">
+    <summary>Shows whether the object is sourced by RTCPeerConnection.</summary>
+  </member>
+  <member name="P:WebSharper.JavaScript.MediaStreamTrack.Id">
+    <summary>Globally unique identifier.</summary>
+  </member>
+  <member name="P:WebSharper.JavaScript.MediaStreamTrack.Kind">
+    <summary>Returns audio or video accoring to the contained medium.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.UserMedia.GetUserMedia(WebSharper.JavaScript.MediaStreamConstraints,System.Action{WebSharper.JavaScript.MediaStream},System.Action{WebSharper.JavaScript.MediaStreamError})">
+    <summary>Gets the MediaStream track specified by the constraints.</summary>
+  </member>
+  <member name="M:WebSharper.JavaScript.MediaDevices.EnumerateDevices(System.Action{WebSharper.JavaScript.MediaDeviceInfo[]})">
+    <summary>Collects information about the user agents available media input and output devices.</summary>
+  </member>
+  <member name="P:WebSharper.JavaScript.MediaStreamErrorEvent.Error">
+    <summary>The error associated with this event.</summary>
+  </member>
+  <member name="P:WebSharper.JavaScript.MediaStreamError.Message">
+    <summary>A UA-dependent string offering extra human-readable information about the error.</summary>
+  </member>
+  <member name="P:WebSharper.JavaScript.MediaStreamError.Name">
+    <summary>The name of the error.</summary>
+  </member>
+  <member name="P:WebSharper.JavaScript.MediaStreamTrackEvent.Track">
+    <summary>The MediaStreamTrack associated with this event.</summary>
+  </member>
+</doc>
